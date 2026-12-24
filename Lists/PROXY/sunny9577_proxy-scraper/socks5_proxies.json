@@ -1,56 +1,91 @@
 [
   {
-    "country": "United States of America",
-    "ip": "184.178.172.14",
-    "port": "4145",
+    "country": "Moldova, Republic of",
+    "ip": "217.156.65.66",
+    "port": "11080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "Chile",
-    "ip": "200.114.66.176",
+    "country": "Germany",
+    "ip": "57.129.120.78",
+    "port": "9050",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Türkiye",
+    "ip": "87.76.138.19",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Russian Federation",
+    "ip": "188.168.51.56",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Hong Kong",
+    "ip": "43.161.199.217",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Türkiye",
-    "ip": "201.4.69.37",
-    "port": "443",
+    "ip": "46.245.163.207",
+    "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Russian Federation",
-    "ip": "158.58.134.65",
-    "port": "10080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Italy",
-    "ip": "80.68.183.166",
+    "ip": "80.93.61.39",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "Mexico",
-    "ip": "148.230.167.203",
+    "country": "United States of America",
+    "ip": "107.149.141.54",
+    "port": "5001",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Romania",
+    "ip": "46.97.43.162",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "Germany",
-    "ip": "185.65.202.227",
+    "country": "Japan",
+    "ip": "45.192.197.165",
+    "port": "5555",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Czechia",
+    "ip": "77.92.222.171",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "Pakistan",
-    "ip": "202.142.153.220",
+    "country": "Hong Kong",
+    "ip": "202.181.24.102",
+    "port": "10834",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Viet Nam",
+    "ip": "116.100.197.166",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
