@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "country": "United States of America",
+    "ip": "184.178.172.14",
+    "port": "4145",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Chile",
+    "ip": "200.114.66.176",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Türkiye",
+    "ip": "201.4.69.37",
+    "port": "443",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Russian Federation",
+    "ip": "158.58.134.65",
+    "port": "10080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Italy",
+    "ip": "80.68.183.166",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Mexico",
+    "ip": "148.230.167.203",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Germany",
+    "ip": "185.65.202.227",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Pakistan",
+    "ip": "202.142.153.220",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  }
+]
